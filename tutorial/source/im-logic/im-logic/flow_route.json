@@ -1,0 +1,67 @@
+[ {
+  "route" : "accel-studio-app/tutorial",
+  "method" : "DELETE",
+  "flowId" : "tutorial-task-delete",
+  "version" : -1,
+  "authentication" : "IMAuthentication",
+  "authenticationParam" : null,
+  "authzUri" : "im-logic-rest://accel-studio-app/tutorial-DELETE",
+  "secured" : true,
+  "responseType" : "imJsonResponse",
+  "responseHeader" : { }
+}, {
+  "route" : "accel-studio-app/tutorial",
+  "method" : "GET",
+  "flowId" : "tutorial-task-refer",
+  "version" : -1,
+  "authentication" : "IMAuthentication",
+  "authenticationParam" : null,
+  "authzUri" : "im-logic-rest://accel-studio-app/tutorial-GET",
+  "secured" : false,
+  "responseType" : "imJsonResponse",
+  "responseHeader" : { }
+}, {
+  "route" : "accel-studio-app/tutorial/list",
+  "method" : "GET",
+  "flowId" : "tutorial-task-list",
+  "version" : -1,
+  "authentication" : "IMAuthentication",
+  "authenticationParam" : null,
+  "authzUri" : "im-logic-rest://accel-studio-app/tutorial/list-GET",
+  "secured" : false,
+  "responseType" : "imJsonResponse",
+  "responseHeader" : { }
+}, {
+  "route" : "accel-studio-app/tutorial/pie-chart",
+  "method" : "GET",
+  "flowId" : "tutorial-task-pie-chart",
+  "version" : -1,
+  "authentication" : "IMAuthentication",
+  "authenticationParam" : null,
+  "authzUri" : "im-logic-rest://accel-studio-app/tutorial/pie-chart-GET",
+  "secured" : false,
+  "responseType" : "imJsonResponse",
+  "responseHeader" : { }
+}, {
+  "route" : "accel-studio-app/tutorial",
+  "method" : "POST",
+  "flowId" : "tutorial-task-register",
+  "version" : -1,
+  "authentication" : "IMAuthentication",
+  "authenticationParam" : null,
+  "authzUri" : "im-logic-rest://accel-studio-app/tutorial-POST",
+  "secured" : true,
+  "responseType" : "imJsonResponse",
+  "responseHeader" : { }
+}, {
+  "route" : "accel-studio-app/tutorial",
+  "method" : "PUT",
+  "flowId" : "tutorial-task-edit",
+  "version" : -1,
+  "authentication" : "IMAuthentication",
+  "authenticationParam" : null,
+  "authzUri" : "im-logic-rest://accel-studio-app/tutorial-PUT",
+  "secured" : true,
+  "responseType" : "imJsonResponse",
+  "responseHeader" : { }
+} ]

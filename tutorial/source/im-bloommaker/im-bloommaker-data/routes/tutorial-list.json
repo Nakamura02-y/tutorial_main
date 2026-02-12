@@ -1,0 +1,32 @@
+{
+  "routeId" : "tutorial-list",
+  "categoryId" : "as_tutorial",
+  "url" : "accel-studio-app/tutorial/list",
+  "method" : "GET",
+  "contentId" : "tutorial-list",
+  "contentVersion" : -1,
+  "routeName" : "タスク管理_研修 タスク一覧画面",
+  "description" : "「タスク管理」テンプレートから作成されたタスク一覧画面のルーティング定義です。",
+  "sortNumber" : 0,
+  "localizes" : {
+    "zh_CN" : {
+      "routeId" : "tutorial-list",
+      "locale" : "zh_CN",
+      "routeName" : "タスク管理_研修 任务列表页面",
+      "description" : "根据「任务管理」模板创建的任务列表页面的路由定义。"
+    },
+    "en" : {
+      "routeId" : "tutorial-list",
+      "locale" : "en",
+      "routeName" : "タスク管理_研修 Task List Screen",
+      "description" : "This task list screen routing definition is created from the \"Task Management\" template."
+    },
+    "ja" : {
+      "routeId" : "tutorial-list",
+      "locale" : "ja",
+      "routeName" : "タスク管理_研修 タスク一覧画面",
+      "description" : "「タスク管理」テンプレートから作成されたタスク一覧画面のルーティング定義です。"
+    }
+  },
+  "preprocesses" : [ ]
+}

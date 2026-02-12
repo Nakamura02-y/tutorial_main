@@ -1,0 +1,36 @@
+{
+  "routeId" : "tutorial-register",
+  "categoryId" : "as_tutorial",
+  "url" : "accel-studio-app/tutorial/register",
+  "method" : "GET",
+  "contentId" : "tutorial-crud",
+  "contentVersion" : -1,
+  "routeName" : "タスク管理_研修 タスク登録画面",
+  "description" : "「タスク管理」テンプレートから作成されたタスク登録画面のルーティング定義です。",
+  "sortNumber" : 0,
+  "localizes" : {
+    "zh_CN" : {
+      "routeId" : "tutorial-register",
+      "locale" : "zh_CN",
+      "routeName" : "タスク管理_研修 任务登记页面",
+      "description" : "根据「任务管理」模板创建的任务登记页面的路由定义。"
+    },
+    "en" : {
+      "routeId" : "tutorial-register",
+      "locale" : "en",
+      "routeName" : "タスク管理_研修 Task Registering Screen",
+      "description" : "This task registering screen routing definition is created from the \"Task Management\" template."
+    },
+    "ja" : {
+      "routeId" : "tutorial-register",
+      "locale" : "ja",
+      "routeName" : "タスク管理_研修 タスク登録画面",
+      "description" : "「タスク管理」テンプレートから作成されたタスク登録画面のルーティング定義です。"
+    }
+  },
+  "preprocesses" : [ {
+    "@class" : "jp.co.intra_mart.foundation.bloommaker.route.BMContentJavaPreprocess",
+    "routeId" : "tutorial-register",
+    "className" : "jp.co.intra_mart.foundation.craftsman.bloommaker.preprocess.ImbqRegisterScreenPreprocessor"
+  } ]
+}
